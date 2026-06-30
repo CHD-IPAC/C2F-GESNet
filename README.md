@@ -122,6 +122,7 @@ copies or substantial portions of the Software.
 
 Contact Information:
 --------------------
+Our code has been fully validated and is guaranteed to run successfully as expected. If you run into any bugs, have questions about the implementation, or need assistance with the setup, please feel free to contact me directly. I am happy to help!
 
 Wenqing Zhou
 
