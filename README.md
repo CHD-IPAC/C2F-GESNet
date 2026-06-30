@@ -25,8 +25,9 @@ Citation
     
 System-specific notes
 ---------------------
-The codes of networks were tested using PyTorch with Python 3.10 on Ubuntu system.
-And the 
+The codes of networks were tested using PyTorch 2.3.1+cu121 with Python 3.10 on Ubuntu system.
+
+And the network implementation also relies on a custom SSM library built upon ViM (Vision Mamba) (users may also substitute it with their own Mamba models), alongside the Natten (Neighborhood Attention) library.
 
 How to use it?
 ---------------------
@@ -78,8 +79,8 @@ Our network (C2F-GESNet) processes superpixel batches in a coarse-to-fine manner
 
 The main C2F-GESNet architecture is implemented under:
 
-text
 ./oold/networks/small_batches_mamba.py
+
 and some of its core modules (e.g. dynamic convolution) can be found in the same folder.
 
 🔹 Training
