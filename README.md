@@ -36,10 +36,14 @@ This repository uses the same UAV-H2 datasets as our previous work (WHU-Hi-HongH
 To prepare the training and testing data, we now adopt a superpixel‑based batch generation strategy.
 First, download the raw datasets from the following link and unzip them locally:
 
+
 ###########################################
+
 Link: https://pan.quark.cn/s/311741ab55ad
 Extraction Code: PaY1
+
 ###########################################
+
 
 After downloading, replace the corresponding empty dataset folders in this repository with the actual data, e.g.:
 
