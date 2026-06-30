@@ -31,6 +31,9 @@ And the network implementation also relies on a custom SSM library built upon Vi
 
 How to use it?
 ---------------------
+
+This project serves as an extension of our previous work, [MsGsFNet](https://github.com/CHD-IPAC/MsGsFNet), which provides the foundational regular data. To generate the final dataset required for network training and testing, users need to execute the `NEW_make_aug_superpixels_batches.py` script provided in this repository. This script takes the regular data from MsGsFNet, integrates it with the graph data, and outputs the complete dataset (containing both regular and graph data) into a newly created directory named `superpixels`. Once this preprocessing step is completed, you can proceed to train and test the network using the data within this `superpixels` folder.
+
 📁 Data Preparation
 
 This repository uses the same UAV-H2 datasets as our previous work (WHU-Hi-HongHu, WHU-Hi-LongKou, WHU-Hi-HanChuan, and QUH-Qingyun).
